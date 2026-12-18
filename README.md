@@ -4,8 +4,6 @@
 
 **An interactive, editable data dashboard with synced KPIs, charts and a data grid, plus layout save and restore.**
 
-[**Live demo →**](https://highchart-dashboard.vercel.app)
-
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Highcharts](https://img.shields.io/badge/Highcharts_Dashboards-1A1A2E?style=flat-square&logo=highcharts&logoColor=white)
