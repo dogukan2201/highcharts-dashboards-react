@@ -1,70 +1,58 @@
-# React + TypeScript + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Highcharts Dashboards × React
 
-Currently, two official plugins are available:
+**An interactive, editable data dashboard with synced KPIs, charts and a data grid, plus layout save and restore.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+[**Live demo →**](https://highchart-dashboard.vercel.app)
 
-## Expanding the ESLint configuration
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Highcharts](https://img.shields.io/badge/Highcharts_Dashboards-1A1A2E?style=flat-square&logo=highcharts&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite_7-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+</div>
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+## Overview
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+A React + TypeScript integration of **Highcharts Dashboards**. One JSON data connector (micronutrient content of foods) feeds every component, so hovering, zooming or hiding data in one view updates the others.
+
+## Features
+
+- **KPI cards** for Vitamin A and Iron against the daily recommended dose
+- **Two column charts** and an **editable DataGrid**, all bound to the same data connector
+- **Cross-component sync**: highlight, visibility and axis extremes stay in step across views
+- **Edit mode**: rearrange and configure components directly in the browser
+- **Save / restore layout**: export the current dashboard configuration to `localStorage` and import it back
+- **Reset** to the default layout in one click
+- Clean component lifecycle (the board is destroyed and re-created safely in React)
+
+## Tech Stack
+
+| Area | Tools |
+| --- | --- |
+| UI | React 19, TypeScript, Tailwind CSS 4 |
+| Charts | Highcharts 12, `@highcharts/dashboards` (Layout module, DataGrid) |
+| Build & Deploy | Vite 7, Vercel |
+
+## Getting Started
+
+```bash
+git clone https://github.com/dogukan2201/highchartDashboard.git highcharts-dashboards-react
+cd highcharts-dashboards-react
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+| Script | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Type-check and build for production |
+| `npm run preview` | Preview the production build |
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Author
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-# highchartDashboard
+**Doğukan Öztürk** · [dogukanozturk.net](https://www.dogukanozturk.net) · [LinkedIn](https://www.linkedin.com/in/dogukan-ozturk-862497221/)
