@@ -20,10 +20,6 @@
 
 A React + TypeScript integration of **Highcharts Dashboards**. One JSON data connector (micronutrient content of foods) feeds every component, so hovering, zooming or hiding data in one view updates the others.
 
-## Screenshots
-
-![Vitamin A and iron KPIs, two column charts and the shared food data grid](docs/highcharts.jpg)
-
 ## Features
 
 - **KPI cards** for Vitamin A and Iron against the daily recommended dose
